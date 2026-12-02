@@ -7,9 +7,11 @@ permalink: /privacy/en/
 
 [한국어](/offgridaid-legal/privacy/)
 
+<!-- Published at https://lukiyh12.github.io/offgridaid-legal/privacy/en/ . Update this file and the published page together when the app changes (network use above all). -->
+
 # Off Grid Aid Privacy Policy
 
-Effective date: November 27, 2026
+Effective date: November 27, 2026 (Last updated: December 2, 2026)
 
 This policy explains how Off Grid Aid (the "app"), made by LegAI Assistant, Inc. ("we"), handles information.
 
@@ -27,9 +29,10 @@ The app stores the following in its private storage on your device when you use 
 | Information | Stored when | Purpose |
 | :--- | :--- | :--- |
 | ICE (in case of emergency) card: name, nationality, blood type, allergies, medications, emergency contact | You fill in the ICE card | Show it on screen in an emergency |
-| Go-bag check marks and item expiry dates | You tick items or enter dates | Keep your checklist and send expiry reminders |
+| Go-bag check marks, household size, pet toggle, and item expiry dates | You tick items or change counts/dates | Keep your checklist, scale quantities, and send expiry reminders |
 | Saved feedback drafts (category, text, language, time) | You tap "save" in the feedback sheet | Keep it so you can copy and send it later |
-| Display language and large-text setting | You change a setting | Remember your settings |
+| Display language, large-text, power-saver setting, and selected/detected country code | You change a setting or country | Remember preferences and local emergency numbers |
+| Active crisis flow & checked steps (expires after 24 hours) | You tick steps in a crisis flow | Resume where you left off |
 | Optional AI search pack model file | You download it | Better on-device search |
 
 Your ICE card can contain health information. The app does not add its own encryption; the data sits in the app's private storage, which your operating system protects. Please use a screen lock on your device.
@@ -63,7 +66,7 @@ The app never sends feedback by itself. If you copy your feedback and email it t
 
 ## 7. Operating system backups
 
-If you have turned on device backup (for example Android Auto Backup or iCloud Backup), your operating system may copy the app's data from section 2 to your Google or Apple account. That backup is between you and the operating system provider; we cannot access it. The AI model file is excluded from backups. You can change backup settings on your device.
+If you have turned on device backup (for example Android Auto Backup or iCloud Backup), your operating system may copy your settings, ICE card, checklists and saved drafts from section 2 to your Google or Apple account. That backup is between you and the operating system provider; we cannot access it. The offline shelter database and optional AI model file are excluded from backups. You can change backup settings on your device.
 
 ## 8. Sharing, processors and international transfers
 
