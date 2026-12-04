@@ -24,7 +24,7 @@ permalink: /sources/
 | Emergency & Crisis Abroad | Ministry of Foreign Affairs (KR) / US Department of State | Travel.State.Gov Crisis Abroad & MOFA SafeTravel Manual | https://www.0404.go.kr/ |
 | Forest, Mountain & Jungle Survival | US Army Survival Manual (FM 21-76) / National Park Service | FM 21-76 Wilderness Survival & Backcountry Safety | https://www.knps.or.kr/ |
 | Sea Drift & Deserted Island Survival | US Coast Guard (USCG) / International Maritime Organization (IMO) | USCG Cold Water & Sea Survival Guide | https://www.uscg.mil/ |
-| Choking, Drowning, Poisoning & Shock | World Health Organization (WHO) / American Heart Association (AHA) / IFRC | AHA First Aid & Red Cross Choking / Rescitation Guidelines | https://www.redcross.org/take-a-class/resources/learn-first-aid/adult-child-choking |
+| Choking, Drowning, Poisoning & Shock | World Health Organization (WHO) / American Heart Association (AHA) / IFRC | AHA First Aid & Red Cross Choking / Resuscitation Guidelines | https://www.redcross.org/take-a-class/resources/learn-first-aid/adult-child-choking |
 | Fractures, Hypothermia, Heatstroke & ORS | World Health Organization (WHO) / IFRC / US CDC | WHO ORS Formula & CDC Extreme Temperature / Trauma Protocol | https://www.who.int/ |
 | Gas Leak, Shock, Submerged Car & Elevator | US FEMA / National Fire Protection Association (NFPA) / Red Cross | Ready.gov Urban Hazards & SWOC Vehicle Escape Protocol | https://www.ready.gov/ |
 | Tornado, Hurricane, Wildfire, Winter Storm & Lightning | US NOAA / National Weather Service / US FEMA / WMO | NOAA & Ready.gov Severe Weather Survival Protocols | https://www.ready.gov/tornadoes |
