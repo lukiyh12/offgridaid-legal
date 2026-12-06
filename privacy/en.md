@@ -11,7 +11,7 @@ permalink: /privacy/en/
 
 # Off Grid Aid Privacy Policy
 
-Effective date: November 27, 2026 (Last updated: December 2, 2026)
+Effective date: November 27, 2026 (Last updated: December 7, 2026)
 
 This policy explains how Off Grid Aid (the "app"), made by LegAI Assistant, Inc. ("we"), handles information.
 
@@ -20,7 +20,7 @@ This policy explains how Off Grid Aid (the "app"), made by LegAI Assistant, Inc.
 - The app has no sign-up, no login, no ads and no analytics or tracking tools.
 - We do not receive or store any personal information through the app. We do not run any server for it.
 - What you enter in the app (your ICE card, checklists and so on) and your location are processed only on your device.
-- The app uses the internet in one case only: when you choose to download the optional AI search pack (section 5).
+- The app uses the internet in one case only: when you explicitly choose to download an optional on-device AI pack (section 5).
 
 ## 2. Information stored only on your device
 
@@ -33,7 +33,7 @@ The app stores the following in its private storage on your device when you use 
 | Saved feedback drafts (category, text, language, time) | You tap "save" in the feedback sheet | Keep it so you can copy and send it later |
 | Display language, large-text, power-saver setting, and selected/detected country code | You change a setting or country | Remember preferences and local emergency numbers |
 | Active crisis flow & checked steps (expires after 24 hours) | You tick steps in a crisis flow | Resume where you left off |
-| Optional AI search pack model file | You download it | Better on-device search |
+| Optional on-device AI model packs (`EmbeddingGemma 2` ~165 MB; `Gemma 4 E2B` ~2.59 GB on 8 GB+ RAM devices) | Only when you tap download | Better on-device search and offline photo/voice/manual grounding |
 
 Your ICE card can contain health information. The app does not add its own encryption; the data sits in the app's private storage, which your operating system protects. Please use a screen lock on your device.
 
@@ -47,14 +47,16 @@ Your ICE card can contain health information. The app does not add its own encry
 ## 4. Device features
 
 - **Notifications:** expiry reminders are local notifications scheduled on your device. No server is involved.
-- **Flashlight:** the SOS light only switches the camera LED on and off. The app never takes photos or video.
+- **Flashlight:** the SOS light switches only the camera LED on and off without capturing images.
+- **Optional Photo / Sign Scan (Camera & Photo Picker):** only when you explicitly tap Photo/Sign Scan, your captured or selected photo is downscaled and analyzed strictly offline on-device to match bundled official guides, then deleted immediately from temporary cache/memory. Images are never stored permanently or uploaded.
+- **Optional 15-Second Voice / Broadcast Input (Microphone):** only when you explicitly tap the 15-second voice button, up to 15 seconds of audio is processed strictly offline on-device and deleted immediately afterward. Audio is never saved or transmitted off your device.
 - **Clipboard:** the app writes to the clipboard only when you tap "copy".
 
-## 5. Internet use: downloading the optional AI search pack
+## 5. Internet use: downloading the optional AI packs
 
-- Only when you tap download in the AI search pack sheet, the app fetches one public model file (about 165 MB) over HTTPS from `huggingface.co`, run by Hugging Face, Inc. (United States), and its content delivery network.
-- The request contains no information about you: no search text, location, ICE data or device identifiers. Like any internet request, the server can see connection details such as your IP address, the time, the file requested and the app name (User-Agent `OffGridAid`). Hugging Face handles these under its own privacy policy (https://huggingface.co/privacy). We do not receive them.
-- The downloaded model runs only on your device. If you never download the pack, the app does not use the internet at all.
+- Only when you tap download in the AI Pack sheet, the app fetches public on-device model files over HTTPS from `huggingface.co`, run by Hugging Face, Inc. (United States), and its content delivery network (the 165 MB `EmbeddingGemma 2` search pack, and on 8 GB+ RAM devices the optional 2.59 GB `Gemma 4 E2B` multimodal pack).
+- The request contains no information about you: no search text, photos, audio, location, ICE data or device identifiers. Like any internet request, the server can see connection details such as your IP address, the time, the file requested and the app name (User-Agent `OffGridAid`). Hugging Face handles these under its own privacy policy (https://huggingface.co/privacy). We do not receive them.
+- Downloaded models run strictly on your device. If you never download a pack, the app does not use the internet at all, and photos or voice inputs never leave your device.
 
 ## 6. If you send us feedback
 
@@ -83,7 +85,7 @@ Because the information in section 2 is only on your device, you can view, chang
 - ICE card, checklist, feedback drafts: edit or delete them in the app
 - AI search pack: delete it in the AI search pack sheet
 - Everything: clear the app's data in your device settings, or uninstall the app
-- Location and notification permissions: turn them off in your device settings at any time
+- Location, microphone, camera, photo library, and notification permissions: turn them off in your device settings at any time
 
 For emails you sent us (section 6), you can ask us to access, correct or delete them, or to stop using them, at the contact below. Depending on where you live (for example the EU, UK, California or South Korea), you may also have the right to complain to your data protection authority.
 
@@ -106,4 +108,4 @@ The app uses no cookies, advertising identifiers, analytics SDKs or similar trac
 
 We will post any change on this page at least 7 days before it takes effect. If a change means the app would start sending information off your device, we will tell you in the app first and ask for consent where required.
 
-- Previous versions: none
+- Previous versions: December 2, 2026 revision (initial AI search pack disclosure)
