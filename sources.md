@@ -31,6 +31,10 @@ permalink: /sources/
 | Crowd Crush & Active Public Threat | US DHS / FEMA / UK Counter Terrorism Policing | Crowd Safety & Run-Hide-Tell / Active Threat Guidance | https://www.ready.gov/public-spaces |
 | Essential Knots, Fire Craft & Natural Navigation | US Army Survival Manual (FM 21-76) / UIAA / National Park Service | FM 21-76 Field Craft, Knots & Leave No Trace Fire Safety | https://www.theuiaa.org/ |
 | Extended Outage Food, Toilet & Hygiene | US CDC Food Safety / WHO Sphere Humanitarian Standards | CDC Food Safety in Power Outages & WHO Water/Sanitation Standards | https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html |
+| Stroke, Heart Attack, Seizure, Hypoglycemia & Emergency Birth | Korea Disease Control & Prevention Agency (KDCA) / IFRC | KDCA Emergency Symptom Guidance & IFRC First Aid Guidelines | https://www.kdca.go.kr/ |
+| Amputation, Eye Injury, Bites, Stings & Impaled Objects | Safety Korea 24 / US CDC NIOSH / Red Cross | Everyday Trauma, Envenomation & Eye Injury First Aid Guidance | https://www.safekorea.go.kr/ |
+| Landslide, Sinkhole & Volcanic Ash Response | Korea Meteorological Administration (KMA) / MOIS / US FEMA | KMA Volcano & Landslide Guidance / US FEMA Ready.gov | https://www.weather.go.kr/w/earthquake-volcano/evacuation.do |
+| Highway Crash, Subway/Tunnel Fire, Wildlife & UXO | Safety Korea 24 (MOIS) / National Fire Agency / NCTC | Highway, Rail, Tunnel, Wildlife & Counter-Terrorism Public Safety Guidance | https://www.safekorea.go.kr/ |
 | Air raid or nuclear alert | Ministry of the Interior and Safety (Safety Korea 24) |  | https://safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=stateOfEmergency&actsHeaderTitle=%EB%B9%84%EC%83%81%EC%82%AC%ED%83%9C&menuSn=4 |
 | Air raid or nuclear alert | Seoul Metropolitan Government: civil defence actions |  | https://news.seoul.go.kr/safe/archives/516212 |
 | Chemical or biological alert | Ministry of the Interior and Safety (Safety Korea 24) |  | https://safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=stateOfEmergency&actsHeaderTitle=%EB%B9%84%EC%83%81%EC%82%AC%ED%83%9C&menuSn=4 |
@@ -91,21 +95,103 @@ permalink: /sources/
 | Dangerous crowd | Ministry of the Interior and Safety: crowd crush actions |  | https://www.mois.go.kr/frt/sub/a06/b13/crowdSafety/screen.do |
 | Gas smell | Changwon City: electricity and gas safety |  | https://bangjae.changwon.go.kr/portal/subpage/sub03_03_04.do?mId=0303020200 |
 | Gas smell | Ministry of the Interior and Safety (Safety Korea 24) |  | https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=electircGasAccident&actsHeaderTitle=%EC%A0%84%EA%B8%B0%C2%B7%EA%B0%80%EC%8A%A4+%EC%82%AC%EA%B3%A0&menuSn=4 |
-| Chest compressions: where and how fast | KDCA Korea Health Information Portal | CPR: how to give chest compressions | https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6226 |
-| Chest compressions: where and how fast | Resuscitation Council UK | 2025 adult basic life support guidelines | https://www.resus.org.uk/node/36437 |
-| Baby under 1: chest compressions (two thumbs, 4 cm) | Korea Disease Control and Prevention Agency (KDCA) | 2025 Korean CPR guidelines: two-thumb infant compressions | https://www.kdca.go.kr/bbs/kdca/42/309906/artclView.do |
-| Baby under 1: chest compressions (two thumbs, 4 cm) | KDCA Korea Health Information Portal | CPR: infant and child compression depth | https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6226 |
-| Not responding but breathing: turn them on their side | KDCA Korea Health Information Portal | CPR: checking for a response and the recovery position | https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6226 |
-| Not responding but breathing: turn them on their side | British Red Cross | First aid for someone unresponsive and breathing | https://www.redcross.org.uk/first-aid/learn-first-aid/unresponsive-and-breathing |
-| Severe bleeding: pressure and a tourniquet | KDCA Korea Health Information Portal | Lacerations: direct pressure and adding gauze | https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5679 |
-| Severe bleeding: pressure and a tourniquet | U.S. Department of Homeland Security | Stop the Bleed: applying a tourniquet | https://www.dhs.gov/publication/stop-bleed-tourniquet |
-| Signalling for rescue | U.S. Army Survival Manual FM 21-76 (1992) | Ch. 19 Signaling Techniques, figures 19-3, 19-4 and 19-6 | https://archive.org/details/fm_21-76_us_army_survival_manual |
-| Signalling for rescue | U.S. Coast Guard Navigation Center | International Navigation Rules, Annex IV: distress signals | https://www.navcen.uscg.gov/navigation-rules-amalgamated |
-| Square knot: joining two ropes of the same size | U.S. Army TC 3-97.61 Military Mountaineering (2025) | Ch. 8 knots, paragraphs 8-75 to 8-77, figure 8-18, page 170 | https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032223 |
-| Square knot: joining two ropes of the same size | U.S. Army FM 4-25.11 First Aid (2004) | Ch. 3 tying dressings, ch. 4 tying splints | https://archive.org/details/FM4-25x11 |
-| Bowline: a fixed loop around an anchor | U.S. Army TC 3-97.61 Military Mountaineering (2025) | Ch. 8 knots, paragraphs 8-78 to 8-80, figure 8-19, page 171 | https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032223 |
-| Figure-eight loop: a strong fixed loop | U.S. Army TC 3-97.61 Military Mountaineering (2025) | Ch. 8 knots, paragraphs 8-48 to 8-50, figure 8-9, page 160 | https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032223 |
-| Clove hitch: tying a line to a bar or branch | U.S. Army TC 3-97.61 Military Mountaineering (2025) | Ch. 8 knots, paragraphs 8-104 to 8-107, figure 8-29, pages 180 to 181 | https://armypubs.army.mil/ProductMaps/PubForm/Details.aspx?PUB_ID=1032223 |
+| Infant choking under 1 | KDCA: 2025 Korean resuscitation guidelines |  | https://www.kdca.go.kr/bbs/kdca/42/309906/artclView.do |
+| Infant choking under 1 | Ministry of the Interior and Safety, Safety Korea 24 |  | https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=firstAid&actsHeaderTitle=%EC%9D%91%EA%B8%89%EC%B2%98%EC%B9%98&menuSn=4 |
+| Drowning rescue | Safety Korea 24: Water safety |  | https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=summerWaterPlay&actsHeaderTitle=%EC%97%AC%EB%A6%84%EC%B2%A0%EB%AC%BC%EB%86%80%EC%9D%B4&menuSn=4 |
+| Drowning rescue | KDCA: 2025 Korean resuscitation guidelines |  | https://www.kdca.go.kr/bbs/kdca/42/309906/artclView.do |
+| Stroke & heart attack signs | KDCA Korea Health Information Portal |  | https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6226 |
+| Stroke & heart attack signs | Seoul Metropolitan Government: What to do before the ambulance arrives |  | https://mediahub.seoul.go.kr/archives/195894 |
+| Seizure & convulsions | KDCA Korea Health Information Portal |  | https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6226 |
+| Seizure & convulsions | Seoul Metropolitan Government: What to do before the ambulance arrives |  | https://mediahub.seoul.go.kr/archives/195894 |
+| Poisoning & overdose | KDCA Korea Health Information Portal |  | https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6226 |
+| Poisoning & overdose | Seoul Metropolitan Government: What to do before the ambulance arrives |  | https://mediahub.seoul.go.kr/archives/195894 |
+| Anaphylaxis & breathing distress | KDCA Korea Health Information Portal |  | https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6226 |
+| Anaphylaxis & breathing distress | Seoul Metropolitan Government: What to do before the ambulance arrives |  | https://mediahub.seoul.go.kr/archives/195894 |
+| Bites & venomous stings | Ministry of the Interior and Safety, Safety Korea 24 |  | https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=firstAid&actsHeaderTitle=%EC%9D%91%EA%B8%89%EC%B2%98%EC%B9%98&menuSn=4 |
+| Bites & venomous stings | Safety Korea 24: Mountain safety |  | https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=mtSafetyAccident&actsHeaderTitle=%EC%82%B0%ED%96%89%EC%95%88%EC%A0%84%EC%82%AC%EA%B3%A0&menuSn=4 |
+| Electric shock | Safety Korea 24: Electricity & gas incidents |  | https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=electircGasAccident&actsHeaderTitle=%EC%A0%84%EA%B8%B0%C2%B7%EA%B0%80%EC%8A%A4+%EC%82%AC%EA%B3%A0&menuSn=4 |
+| Electric shock | KDCA Korea Health Information Portal |  | https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6226 |
+| Fracture & spine injury | Ministry of the Interior and Safety, Safety Korea 24 |  | https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=firstAid&actsHeaderTitle=%EC%9D%91%EA%B8%89%EC%B2%98%EC%B9%98&menuSn=4 |
+| Fracture & spine injury | Yeonsu-gu First Aid Guidance |  | https://www.yeonsu.go.kr/safety/cyber/act/emergency.asp |
+| Heatstroke & severe heat | Ministry of the Interior and Safety, Safety Korea 24 |  | https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=firstAid&actsHeaderTitle=%EC%9D%91%EA%B8%89%EC%B2%98%EC%B9%98&menuSn=4 |
+| Heatstroke & severe heat | KDCA Korea Health Information Portal |  | https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6226 |
+| Hypothermia & frostbite | Ministry of the Interior and Safety, Safety Korea 24 |  | https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=firstAid&actsHeaderTitle=%EC%9D%91%EA%B8%89%EC%B2%98%EC%B9%98&menuSn=4 |
+| Hypothermia & frostbite | US FEMA Ready.gov: Winter Weather |  | https://www.ready.gov/winter-weather |
+| Diabetic hypoglycemia | KDCA Korea Health Information Portal |  | https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6226 |
+| Diabetic hypoglycemia | Seoul Metropolitan Government: What to do before the ambulance arrives |  | https://mediahub.seoul.go.kr/archives/195894 |
+| Emergency childbirth | National Fire Agency: Calling 119 |  | https://www.nfa.go.kr/nfa/safetyinfo/emergencyservice/119emergencydeclaration |
+| Emergency childbirth | Seoul Metropolitan Government: What to do before the ambulance arrives |  | https://mediahub.seoul.go.kr/archives/195894 |
+| Amputation, eye & impaled trauma | Ministry of the Interior and Safety, Safety Korea 24 |  | https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=firstAid&actsHeaderTitle=%EC%9D%91%EA%B8%89%EC%B2%98%EC%B9%98&menuSn=4 |
+| Amputation, eye & impaled trauma | Seoul Metropolitan Government: What to do before the ambulance arrives |  | https://mediahub.seoul.go.kr/archives/195894 |
+| Landslide & sinkhole | Safety Korea 24: Mountain safety |  | https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=mtSafetyAccident&actsHeaderTitle=%EC%82%B0%ED%96%89%EC%95%88%EC%A0%84%EC%82%AC%EA%B3%A0&menuSn=4 |
+| Landslide & sinkhole | US FEMA Ready.gov: Landslides & Debris Flow |  | https://www.ready.gov/landslides-debris-flow |
+| Lightning safety | US FEMA Ready.gov: Severe Weather & Lightning |  | https://www.ready.gov/severe-weather |
+| Lightning safety | Safety Korea 24: Mountain safety |  | https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=mtSafetyAccident&actsHeaderTitle=%EC%82%B0%ED%96%89%EC%95%88%EC%A0%84%EC%82%AC%EA%B3%A0&menuSn=4 |
+| Volcano & volcanic ash | Korea Meteorological Administration: Earthquake & volcano safety |  | https://www.weather.go.kr/w/earthquake-volcano/evacuation.do |
+| Volcano & volcanic ash | US FEMA Ready.gov: Volcanoes |  | https://www.ready.gov/volcanoes |
+| Blizzard & extreme cold | US FEMA Ready.gov: Winter Weather |  | https://www.ready.gov/winter-weather |
+| Blizzard & extreme cold | Safety Korea 24: Mountain safety |  | https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=mtSafetyAccident&actsHeaderTitle=%EC%82%B0%ED%96%89%EC%95%88%EC%A0%84%EC%82%AC%EA%B3%A0&menuSn=4 |
+| Tornado shelter | US FEMA Ready.gov: Tornadoes |  | https://www.ready.gov/tornadoes |
+| Tornado shelter | US FEMA Ready.gov: Severe Weather & Lightning |  | https://www.ready.gov/severe-weather |
+| Highway crash & secondary danger | Ministry of the Interior and Safety, Safety Korea 24 |  | https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=firstAid&actsHeaderTitle=%EC%9D%91%EA%B8%89%EC%B2%98%EC%B9%98&menuSn=4 |
+| Highway crash & secondary danger | National Fire Agency: Calling 119 |  | https://www.nfa.go.kr/nfa/safetyinfo/emergencyservice/119emergencydeclaration |
+| Rail, tunnel fire & track fall | Incheon Metropolitan City: Fire response |  | https://www.incheon.go.kr/safe/SAFE020201 |
+| Rail, tunnel fire & track fall | Ministry of the Interior and Safety, Safety Korea 24 |  | https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=firstAid&actsHeaderTitle=%EC%9D%91%EA%B8%89%EC%B2%98%EC%B9%98&menuSn=4 |
+| Wild animal & swarm encounter | Safety Korea 24: Mountain safety |  | https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=mtSafetyAccident&actsHeaderTitle=%EC%82%B0%ED%96%89%EC%95%88%EC%A0%84%EC%82%AC%EA%B3%A0&menuSn=4 |
+| Wild animal & swarm encounter | Ministry of the Interior and Safety, Safety Korea 24 |  | https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=firstAid&actsHeaderTitle=%EC%9D%91%EA%B8%89%EC%B2%98%EC%B9%98&menuSn=4 |
+| Suspicious package or UXO | Office for Government Policy Coordination · Counter-Terrorism Center |  | https://www.nctc.go.kr/base/main/view |
+| Suspicious package or UXO | Ministry of the Interior and Safety, Safety Korea 24 |  | https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=firstAid&actsHeaderTitle=%EC%9D%91%EA%B8%89%EC%B2%98%EC%B9%98&menuSn=4 |
+| Adult Hands-Only CPR | Resuscitation Council UK | 2021/2025 Adult Basic Life Support Guidelines | https://www.resus.org.uk/library/2021-resuscitation-guidelines/adult-basic-life-support-guidelines |
+| Adult Hands-Only CPR | KDCA Korea Health Information Portal | CPR: How to Give Chest Compressions | https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6226 |
+| Infant CPR (Under 1 Year) | Resuscitation Council UK | Paediatric Basic Life Support Guidelines | https://www.resus.org.uk/library/2021-resuscitation-guidelines/paediatric-basic-life-support-guidelines |
+| Infant CPR (Under 1 Year) | Korea Disease Control and Prevention Agency (KDCA) | 2025 Korean CPR Guidelines: Two-Thumb Infant Compressions | https://www.kdca.go.kr/bbs/kdca/42/309906/artclView.do |
+| Recovery Position (Breathing Normally) | British Red Cross | Unresponsive and Breathing Recovery Position | https://www.redcross.org.uk/first-aid/learn-first-aid/unresponsive-and-breathing |
+| Recovery Position (Breathing Normally) | Resuscitation Council UK | 2021/2025 Adult Basic Life Support Guidelines | https://www.resus.org.uk/library/2021-resuscitation-guidelines/adult-basic-life-support-guidelines |
+| Official Stop The Bleed Hemorrhage Control | U.S. Dept. of Homeland Security | Stop The Bleed Campaign Guidance | https://www.dhs.gov/stopthebleed |
+| Official Stop The Bleed Hemorrhage Control | U.S. Army | U.S. Army Field Manuals (FM 4-25.11 / FM 21-76 / FM 3-25.26) | https://armypubs.army.mil/ProductMaps/PubForm/FM.aspx |
+| Choking Rescue · Back Blows & Thrusts | U.S. Army | U.S. Army Field Manuals (FM 4-25.11 / FM 21-76 / FM 3-25.26) | https://armypubs.army.mil/ProductMaps/PubForm/FM.aspx |
+| Choking Rescue · Back Blows & Thrusts | American Red Cross | Choking Rescue & Abdominal Thrusts | https://www.redcross.org/take-a-class/performing-heimlich-maneuver |
+| Burn First Aid · Cool 20 Minutes | British Red Cross | First Aid for Burns | https://www.redcross.org.uk/first-aid/learn-first-aid/burns |
+| Burn First Aid · Cool 20 Minutes | U.S. Army | U.S. Army Field Manuals (FM 4-25.11 / FM 21-76 / FM 3-25.26) | https://armypubs.army.mil/ProductMaps/PubForm/FM.aspx |
+| Shock Position · Airway · Chest Seal | U.S. Army | U.S. Army Field Manuals (FM 4-25.11 / FM 21-76 / FM 3-25.26) | https://armypubs.army.mil/ProductMaps/PubForm/FM.aspx |
+| Shock Position · Airway · Chest Seal | U.S. Army | U.S. Army Survival ATP 3-50.21 | https://armypubs.army.mil/ProductMaps/PubForm/ATP.aspx |
+| Fracture Splints · Slings · C-Spine Hold | U.S. Army | U.S. Army Field Manuals (FM 4-25.11 / FM 21-76 / FM 3-25.26) | https://armypubs.army.mil/ProductMaps/PubForm/FM.aspx |
+| Emergency Drag, Seat Carry & Litter | U.S. Army | U.S. Army Field Manuals (FM 4-25.11 / FM 21-76 / FM 3-25.26) | https://armypubs.army.mil/ProductMaps/PubForm/FM.aspx |
+| Hypothermia · Heatstroke · Snakebite | U.S. Army | U.S. Army Field Manuals (FM 4-25.11 / FM 21-76 / FM 3-25.26) | https://armypubs.army.mil/ProductMaps/PubForm/FM.aspx |
+| Hypothermia · Heatstroke · Snakebite | U.S. CDC | Venomous Snakes Emergency Care | https://www.cdc.gov/niosh/topics/snakes/ |
+| FEMA Earthquake · Drop, Cover & Hold On | FEMA | Earthquake Preparedness (V-1003) | https://www.fema.gov/emergency-managers/risk-management/earthquakes |
+| FEMA Earthquake · Drop, Cover & Hold On | Ready.gov / FEMA | Earthquakes Safety Guide | https://www.ready.gov/earthquakes |
+| Aftershocks · Trapped Tapping · Utilities | Ready.gov / FEMA | Earthquakes Safety Guide | https://www.ready.gov/earthquakes |
+| Fire Escape · Back-of-Hand · Stay Low | Ready.gov / FEMA | Home Fires Escape Safety | https://www.ready.gov/home-fires |
+| Fire Escape · Back-of-Hand · Stay Low | FEMA | Are You Ready? Citizen Preparedness (IS-22) | https://www.fema.gov/emergency-managers |
+| Flood & Tsunami Evacuation Thresholds | NOAA / National Weather Service | Turn Around Don't Drown Flood Safety | https://www.weather.gov/safety/flood-turn-around-dont-drown |
+| Flood & Tsunami Evacuation Thresholds | Ready.gov / FEMA | Tsunami Preparedness & High Ground | https://www.ready.gov/tsunamis |
+| High Wind · Lightning Crouch · Wildfire Exit | Ready.gov / FEMA | Severe Weather & Lightning Safety | https://www.ready.gov/severe-weather |
+| High Wind · Lightning Crouch · Wildfire Exit | Ready.gov / FEMA | Wildfires Evacuation Safety | https://www.ready.gov/wildfires |
+| Blast Cover & Radiation Shielding Layers | Ready.gov / FEMA | Nuclear Explosion & Fallout Decontamination | https://www.ready.gov/nuclear-explosion |
+| Blast Cover & Radiation Shielding Layers | U.S. Army | U.S. Army Field Manuals (FM 4-25.11 / FM 21-76 / FM 3-25.26) | https://armypubs.army.mil/ProductMaps/PubForm/FM.aspx |
+| CBRN Seal Room · Decon · 7-10 Rule | Ready.gov / FEMA | Nuclear Explosion & Fallout Decontamination | https://www.ready.gov/nuclear-explosion |
+| CBRN Seal Room · Decon · 7-10 Rule | U.S. CDC | Radiation Emergencies Decontamination | https://www.cdc.gov/radiation-emergencies/ |
+| Gas Leak · Electrocution · Sinking Vehicle | U.S. Army | U.S. Army Field Manuals (FM 4-25.11 / FM 21-76 / FM 3-25.26) | https://armypubs.army.mil/ProductMaps/PubForm/FM.aspx |
+| Gas Leak · Electrocution · Sinking Vehicle | Ready.gov / FEMA | Floods & Vehicle Water Escape | https://www.ready.gov/floods |
+| Outage CO Safety · Cold Food · Twin-Bucket Sanitation | U.S. CDC | Power Outage CO & Food Safety | https://www.cdc.gov/disasters/poweroutages/needtoknow.html |
+| Outage CO Safety · Cold Food · Twin-Bucket Sanitation | Ready.gov / FEMA | Power Outages Preparedness | https://www.ready.gov/power-outages |
+| Crowd Crush Guard · Public Threat · Travel Safety | Ready.gov / FEMA | Public Place Threats & Crowd Safety | https://www.ready.gov/attacks-public-places |
+| ATP 3-50.21 Filter · Boiling · Solar Still | U.S. Army | U.S. Army Survival ATP 3-50.21 | https://armypubs.army.mil/ProductMaps/PubForm/ATP.aspx |
+| ATP 3-50.21 Filter · Boiling · Solar Still | U.S. CDC | Making Water Safe in an Emergency | https://www.cdc.gov/healthywater/emergency/making-water-safe.html |
+| ATP 3-50.21 Fire Lays · Ferro Rod · Bow Drill | U.S. Army | U.S. Army Survival ATP 3-50.21 | https://armypubs.army.mil/ProductMaps/PubForm/ATP.aspx |
+| Emergency Shelters · Tarp · Debris Hut · Snow Cave | U.S. Army | U.S. Army Survival ATP 3-50.21 | https://armypubs.army.mil/ProductMaps/PubForm/ATP.aspx |
+| Sun Shadow · Watch · Stars · Stream Crossing | U.S. Army | U.S. Army Survival ATP 3-50.21 | https://armypubs.army.mil/ProductMaps/PubForm/ATP.aspx |
+| Sun Shadow · Watch · Stars · Stream Crossing | U.S. Army | U.S. Army Field Manuals (FM 4-25.11 / FM 21-76 / FM 3-25.26) | https://armypubs.army.mil/ProductMaps/PubForm/FM.aspx |
+| HELP Posture · Rip Current Escape · Raft | U.S. Army | U.S. Army Field Manuals (FM 4-25.11 / FM 21-76 / FM 3-25.26) | https://armypubs.army.mil/ProductMaps/PubForm/FM.aspx |
+| HELP Posture · Rip Current Escape · Raft | NOAA / National Weather Service | Rip Current Survival Guide | https://www.weather.gov/safety/ripcurrent |
+| Distress Signals · Ground-to-Air · Mirror | U.S. Army | U.S. Army Field Manuals (FM 4-25.11 / FM 21-76 / FM 3-25.26) | https://armypubs.army.mil/ProductMaps/PubForm/FM.aspx |
+| Distress Signals · Ground-to-Air · Mirror | U.S. Coast Guard | Visual Distress Signals Guide | https://www.navcen.uscg.gov/visual-distress-signals |
+| TC 3-97.61 Square (Reef) Knot | U.S. Army | U.S. Army Mountaineering TC 3-97.61 (2025) | https://armypubs.army.mil/ProductMaps/PubForm/TC.aspx |
+| TC 3-97.61 Bowline Fixed Loop | U.S. Army | U.S. Army Mountaineering TC 3-97.61 (2025) | https://armypubs.army.mil/ProductMaps/PubForm/TC.aspx |
+| TC 3-97.61 Figure-8 on a Bight | U.S. Army | U.S. Army Mountaineering TC 3-97.61 (2025) | https://armypubs.army.mil/ProductMaps/PubForm/TC.aspx |
+| TC 3-97.61 Clove Hitch | U.S. Army | U.S. Army Mountaineering TC 3-97.61 (2025) | https://armypubs.army.mil/ProductMaps/PubForm/TC.aspx |
+| TC 3-97.61 Prusik Friction & Alpine Butterfly | U.S. Army | U.S. Army Mountaineering TC 3-97.61 (2025) | https://armypubs.army.mil/ProductMaps/PubForm/TC.aspx |
 
 ### 이름으로 인용된 기관 홈페이지 / Home pages of organizations cited by name
 
@@ -128,6 +214,10 @@ permalink: /sources/
 - Sphere Humanitarian Standards: https://spherestandards.org/
 - Tokyo Metropolitan Government – Tokyo Bousai: https://www.bousai.metro.tokyo.lg.jp/
 - Korea National Park Service: https://www.knps.or.kr/
+- Korea Disease Control and Prevention Agency (KDCA): https://www.kdca.go.kr/
+- Korea Meteorological Administration (KMA): https://www.weather.go.kr/
+- National Counter-Terrorism Center (Korea): https://www.nctc.go.kr/
+- U.S. CDC National Institute for Occupational Safety and Health (NIOSH): https://www.cdc.gov/niosh/
 
 ## 2. 대피소 데이터 / Shelter data
 
