@@ -186,6 +186,19 @@ class StoreInsightsTest(unittest.TestCase):
             {"status": "summarized", "rows": 2, "totals": {"counts": 7}},
         )
 
+    def test_app_store_downloads_export_filters_by_app_apple_identifier(self):
+        apple = self.temp_dir / "apple-downloads.tsv"
+        apple.write_text(
+            "App Apple Identifier\tDownload Type\tCounts\n"
+            "6839970208\tFirst-time Download\t4\n"
+            "1\tFirst-time Download\t9\n",
+            encoding="utf-8",
+        )
+        self.assertEqual(
+            store_insights.summarize_export(apple, "app_store_connect"),
+            {"status": "summarized", "rows": 1, "totals": {"counts": 4}},
+        )
+
     def test_local_markdown_displays_export_totals(self):
         play = self.temp_dir / "play.csv"
         play.write_text("Daily User Installs\n5\n", encoding="utf-8-sig")

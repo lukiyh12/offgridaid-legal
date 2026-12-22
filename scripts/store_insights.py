@@ -16,7 +16,7 @@ LOOKUP_URL = "https://itunes.apple.com/lookup"
 DEFAULT_COUNTRIES = ("US", "KR", "GB", "CA", "AU", "JP", "DE", "FR")
 EXPORTS = {
     "app_store_connect": {
-        "id_column": "apple identifier",
+        "id_columns": ("app apple identifier", "apple identifier"),
         "app_id": str(APP_ID),
         "metrics": (
             "units",
@@ -27,7 +27,7 @@ EXPORTS = {
         ),
     },
     "play_console": {
-        "id_column": "package name",
+        "id_columns": ("package name",),
         "app_id": PLAY_PACKAGE,
         "metrics": (
             "daily device installs",
@@ -103,14 +103,15 @@ def read_export(report, spec):
     delimiter = "\t" if "\t" in header_line else ","
     header = next(csv.reader([header_line], delimiter=delimiter, strict=True), [])
     names = [name.strip().casefold() for name in header]
-    id_column = spec["id_column"]
     metrics = {
         metric: names.index(metric) for metric in spec["metrics"] if metric in names
     }
     if not metrics or len(names) != len(set(names)):
         return {"status": "invalid_report"}
 
-    id_index = names.index(id_column) if id_column in names else None
+    id_index = next(
+        (names.index(column) for column in spec["id_columns"] if column in names), None
+    )
     totals = {}
     rows = 0
     for row in csv.reader(report, delimiter=delimiter, strict=True):
