@@ -173,6 +173,19 @@ class StoreInsightsTest(unittest.TestCase):
         )
         self.urlopen.assert_not_called()
 
+    def test_app_store_downloads_export_sums_counts(self):
+        apple = self.temp_dir / "apple-downloads.tsv"
+        apple.write_text(
+            "Date\tDownload Type\tCounts\n"
+            "2026-12-01\tFirst-time Download\t4\n"
+            "2026-12-01\tRedownload\t3\n",
+            encoding="utf-8",
+        )
+        self.assertEqual(
+            store_insights.summarize_export(apple, "app_store_connect"),
+            {"status": "summarized", "rows": 2, "totals": {"counts": 7}},
+        )
+
     def test_local_markdown_displays_export_totals(self):
         play = self.temp_dir / "play.csv"
         play.write_text("Daily User Installs\n5\n", encoding="utf-8-sig")

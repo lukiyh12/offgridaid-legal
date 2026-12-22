@@ -18,7 +18,13 @@ EXPORTS = {
     "app_store_connect": {
         "id_column": "apple identifier",
         "app_id": str(APP_ID),
-        "metrics": ("units", "first-time downloads", "redownloads", "total downloads"),
+        "metrics": (
+            "units",
+            "first-time downloads",
+            "redownloads",
+            "total downloads",
+            "counts",
+        ),
     },
     "play_console": {
         "id_column": "package name",
