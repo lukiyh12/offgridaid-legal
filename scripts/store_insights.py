@@ -108,6 +108,8 @@ def read_export(report, spec):
     }
     if not metrics or len(names) != len(set(names)):
         return {"status": "invalid_report"}
+    if "counts" in metrics and "event" in names:
+        return {"status": "invalid_report"}
 
     id_index = next(
         (names.index(column) for column in spec["id_columns"] if column in names), None

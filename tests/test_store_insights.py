@@ -199,6 +199,19 @@ class StoreInsightsTest(unittest.TestCase):
             {"status": "summarized", "rows": 1, "totals": {"counts": 4}},
         )
 
+    def test_app_store_installations_and_deletions_export_is_rejected(self):
+        apple = self.temp_dir / "apple-installations-deletions.tsv"
+        apple.write_text(
+            "App Apple Identifier\tEvent\tCounts\n"
+            "6839970208\tInstallation\t7\n"
+            "6839970208\tDeletion\t2\n",
+            encoding="utf-8",
+        )
+        self.assertEqual(
+            store_insights.summarize_export(apple, "app_store_connect"),
+            {"status": "invalid_report"},
+        )
+
     def test_local_markdown_displays_export_totals(self):
         play = self.temp_dir / "play.csv"
         play.write_text("Daily User Installs\n5\n", encoding="utf-8-sig")
