@@ -4,7 +4,17 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="{{ site.description | escape }}">
-    <title>{{ page.title | escape }} | Offline emergency preparedness</title>
+    {% assign landing_title = page.title | append: " | Offline emergency preparedness" %}
+    {% assign landing_url = "https://lukiyh12.github.io/offgridaid-legal/" %}
+    <title>{{ landing_title | escape }}</title>
+    <link rel="canonical" href="{{ landing_url }}">
+    <meta property="og:title" content="{{ landing_title | escape }}">
+    <meta property="og:description" content="{{ site.description | escape }}">
+    <meta property="og:url" content="{{ landing_url }}">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="{{ landing_title | escape }}">
+    <meta name="twitter:description" content="{{ site.description | escape }}">
     <link rel="stylesheet" href="{{ '/assets/landing.css' | relative_url }}">
   </head>
   <body>
